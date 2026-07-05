@@ -129,13 +129,13 @@ Ensure you have XAMPP, WAMP, or any Apache/PHP/MySQL stack running on your compu
 ### Step 2: Set Up Database
 1.  Open your browser and go to `http://localhost/phpmyadmin/`.
 2.  Create a new database named **`employee_management`**.
-3.  Click **Import**, choose the SQL file [employee_management.sql](file:///c:/Users/Gaurav%20Gawali/Documents/GitHub/Employee-Management-system/database/employee_management.sql) from the `database` folder, and click **Go**.
+3.  Click **Import**, choose the SQL file [employee_management.sql](file:///c:/Users/Shrirang%20Patil/Documents/GitHub/Employee-Management-system/database/employee_management.sql) from the `database` folder, and click **Go**.
 
 ### Step 3: Copy Project Files to Web Root
 Copy the entire `Employee-Management-system` directory to your server's HTML root (e.g. `C:/xampp/htdocs/employee/`).
 
 ### Step 4: Verify Database Connection Configurations
-Open [connection.php](file:///c:/Users/Gaurav%20Gawali/Documents/GitHub/Employee-Management-system/connection.php) and confirm host, user, password, and database variables:
+Open [connection.php](file:///c:/Users/Shrirang%20Patil/Documents/GitHub/Employee-Management-system/connection.php) and confirm host, user, password, and database variables:
 ```php
 $dbhost = "localhost";
 $dbuser = "root";
@@ -155,7 +155,7 @@ This section provides detailed answers to key technical design and operational q
 
 ### Q1: How is the database connected using PHP?
 **Answer**:
-> "We use **MySQLi** procedural connections in [connection.php](file:///c:/Users/Gaurav%20Gawali/Documents/GitHub/Employee-Management-system/connection.php):
+> "We use **MySQLi** procedural connections in [connection.php](file:///c:/Users/Shrirang%20Patil/Documents/GitHub/Employee-Management-system/connection.php):
 > `$conn = mysqli_connect($dbhost, $dbuser, $dbpass, $dbname);`
 > This establishes a TCP/IP socket connection to MySQL. We verify it using `if(!isset($conn))` to ensure errors are caught before executing page operations."
 
